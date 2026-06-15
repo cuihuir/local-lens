@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and package caches
+venv*/
+.venv/
+.uv-cache/
+.uv-python/
+.pip-cache/
+
+# Local model weights and runtime artifacts
+models/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Local generated samples
+test_text.png
+
+# Local agent/tool state
+.claude/
+.codex/
+.agents/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
